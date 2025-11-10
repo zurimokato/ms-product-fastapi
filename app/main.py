@@ -1,0 +1,1 @@
+from app.adapters.http.api import app  # ASGI entrypoint for uvicorn

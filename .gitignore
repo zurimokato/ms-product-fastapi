@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Byte-compiled / compiled files
+*.so
+*.dll
+*.dylib
+
+# Logs
+*.log
+logs/
+
+# Alembic cache
+alembic/__pycache__/
+
+# Database volumes (Docker)
+pg_data/
+
+# Docker
+*.pid
+*.seed
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Coverage
+.coverage
+htmlcov/
+
+# Testing cache
+.pytest_cache/
+
+# Build
+build/
+dist/
+*.egg-info/
